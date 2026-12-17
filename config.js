@@ -7,7 +7,7 @@
  * 3. (Opcional, para quando iniciar tráfego pago) Preencha META_PIXEL_ID e GA4_ID.
  */
 window.TEARTE_CONFIG = {
-  CHECKOUT_URL: "",
+  CHECKOUT_URL: "https://pay.hotmart.com/B109033269P",
   WHATSAPP_CONSULTA_URL: "",
   META_PIXEL_ID: "",
   GA4_ID: "",

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inscrição Confirmada — O Céu de 2027 | TearTe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">✦</span> TearTe
+      </a>
+      <span class="topbar-tag">Compra Confirmada</span>
+    </div>
+  </header>
+
+  <main class="section" style="border-bottom:none;">
+    <div class="container-narrow">
+      <div class="card" style="padding: 36px 28px; margin-bottom: 24px;">
+        <span class="eyebrow">Bem-vinda ao Céu de 2027</span>
+        <h1 style="font-size: clamp(32px, 5vw, 46px); margin-bottom: 14px;">Sua vaga na 1ª Edição está garantida.</h1>
+        <p style="font-size: 15.5px; color: var(--ink-soft); margin-bottom: 22px;">
+          A Hotmart acabou de enviar para o seu e-mail de compra o link de acesso à área de membros. Veja os dois passos simples abaixo:
+        </p>
+
+        <ul class="check-list">
+          <li><strong>Agora (acesso imediato):</strong> dentro da área de membros, baixe o arquivo <code>O_Ceu_de_2027_Janeiro_TearTe.ics</code> e o <strong>Manual de Importação</strong> para já testar Janeiro/2027 no seu Google Calendar hoje.</li>
+          <li><strong>Até 20/12/2026:</strong> o arquivo anual completo com os <strong>365 dias revisados</strong> entrará automaticamente na mesma área de membros (e você receberá aviso por e-mail assim que estiver disponível).</li>
+        </ul>
+      </div>
+
+      <!-- CTA SUAVE PARA CONSULTA PREVISÕES 2027 -->
+      <div class="card-soft" style="padding: 28px;">
+        <span class="eyebrow">Aprofundamento individual (opcional)</span>
+        <h2 style="font-size: 28px; margin-bottom: 10px;">Quer ler como o céu de 2027 conversa com o seu Mapa Natal?</h2>
+        <p style="margin-bottom: 18px;">
+          O planner acompanha o céu coletivo dia a dia. Se você quiser mapear os trânsitos específicos no seu mapa pessoal e a sua Revolução Solar para 2027, fale com a nossa equipe sobre a <strong>Consulta de Previsões 2027</strong>.
+        </p>
+        <a href="#" id="consulta-cta" class="btn-secondary" style="display:inline-flex;">
+          Saber mais sobre a Consulta 2027
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      Autoria: Thaís Aguiar • TearTe — O Céu de 2027 (Planner Astrológico Digital)<br />
+      Compra processada com segurança pela Hotmart • Garantia de 7 dias
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script>
+    (function () {
+      var cfg = window.TEARTE_CONFIG || {};
+      var btn = document.getElementById("consulta-cta");
+      if (!btn) return;
+      if (cfg.WHATSAPP_CONSULTA_URL) {
+        btn.setAttribute("href", cfg.WHATSAPP_CONSULTA_URL);
+        btn.setAttribute("target", "_blank");
+        btn.setAttribute("rel", "noopener noreferrer");
+      } else {
+        btn.addEventListener("click", function (ev) {
+          ev.preventDefault();
+          alert("Canal de atendimento direto em configuração. Em breve você também receberá o convite no e-mail da TearTe.");
+        });
+      }
+      if (cfg.META_PIXEL_ID) {
+        !(function (f, b, e, v, n, t, s) {
+          if (f.fbq) return;
+          n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+          if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = [];
+          t = b.createElement(e); t.async = !0; t.src = v;
+          s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+        })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+        window.fbq("init", cfg.META_PIXEL_ID);
+        window.fbq("track", "PageView");
+        window.fbq("track", "Purchase", { value: 44.0, currency: "BRL" });
+      }
+    })();
+  </script>
+</body>
+</html>

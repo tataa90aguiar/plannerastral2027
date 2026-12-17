@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O Céu de 2027 — Planner Astrológico Digital | TearTe</title>
+  <meta name="description" content="Acompanhe a Lua nos signos, mudanças lunares com horário de Brasília, fases e principais movimentos planetários de 2027 direto no seu Google Calendar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#topo" class="brand">
+        <span class="brand-mark">✦</span> TearTe
+      </a>
+      <span class="topbar-tag">Pré-venda • 1ª Edição 2027</span>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">O Céu de 2027 • Planner Astrológico Digital</span>
+        <h1>Os movimentos do céu organizados no calendário que você já usa.</h1>
+        <p class="hero-sub">
+          Acompanhe a Lua nos signos todos os dias, os horários exatos de virada lunar, as fases, eclipses e os principais trânsitos planetários de 2027 dentro do seu Google Calendar — com leitura simbólica e perguntas práticas para o cotidiano.
+        </p>
+
+        <div class="hero-badge">
+          <span><strong>R$ 44</strong> (pagamento único)</span>
+          <span class="dot">•</span>
+          <span>Acesso imediato a <strong>Janeiro/2027</strong></span>
+          <span class="dot">•</span>
+          <span>Ano completo (365 dias) liberado até <strong>20/12</strong></span>
+        </div>
+
+        <div class="cta-group">
+          <a href="#oferta" class="btn-primary js-checkout-cta" data-cta="hero">
+            Garantir minha vaga na pré-venda — R$ 44
+          </a>
+          <span class="cta-micro">Arquivo .ics para Google Calendar • Fuso de Brasília (UTC-3) • 7 dias de garantia</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREVIEW INTERATIVA REAL -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Por dentro do Google Calendar</span>
+          <h2>Veja exatamente como aparece no seu celular</h2>
+          <p>Toque nos dias reais de Janeiro de 2027 abaixo para testar a leitura diária.</p>
+        </div>
+
+        <div class="preview-shell" id="calendar-preview">
+          <div class="preview-tabs" role="tablist">
+            <button type="button" class="preview-tab is-active" data-day="01" role="tab" aria-selected="true">
+              <span class="preview-tab-date">01 Jan • Sex</span>
+              <span class="preview-tab-label">Troca de Lua c/ hora</span>
+            </button>
+            <button type="button" class="preview-tab" data-day="07" role="tab" aria-selected="false">
+              <span class="preview-tab-date">07 Jan • Qui</span>
+              <span class="preview-tab-label">Lua Nova + Vênus</span>
+            </button>
+            <button type="button" class="preview-tab" data-day="10" role="tab" aria-selected="false">
+              <span class="preview-tab-date">10 Jan • Dom</span>
+              <span class="preview-tab-label">Marte Retrógrado</span>
+            </button>
+            <button type="button" class="preview-tab" data-day="22" role="tab" aria-selected="false">
+              <span class="preview-tab-date">22 Jan • Sex</span>
+              <span class="preview-tab-label">Lua Cheia em Leão</span>
+            </button>
+          </div>
+
+          <div class="gcal-card" id="gcal-display">
+            <!-- Preenchido via app.js com os dados reais validados de Jan/2027 -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRONOGRAMA TRANSPARENTE DA PRÉ-VENDA -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Transparência na entrega</span>
+          <h2>Como funciona a pré-venda em 2 etapas</h2>
+          <p>Sem promessas vagas: você já testa hoje e recebe o ano inteiro conferido em 48 horas.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <span class="tag-stage tag-now">Liberado na hora da compra</span>
+            <h3>1. Amostra completa de Janeiro/2027</h3>
+            <ul class="check-list">
+              <li>Arquivo <strong>.ics</strong> com os <strong>31 dias de Janeiro/2027</strong> já conferidos em horário de Brasília.</li>
+              <li><strong>14 transições lunares</strong> de janeiro sinalizadas com ambos os signos e minuto exato.</li>
+              <li>Fases da Lua e trânsitos de janeiro (Vênus em Sagitário, Marte retrógrado, Sol em Aquário e Mercúrio).</li>
+              <li><strong>Manual de Importação</strong> passo a passo para deixar sua agenda organizada e fácil de ligar/desligar no celular.</li>
+            </ul>
+          </article>
+
+          <article class="card-soft">
+            <span class="tag-stage tag-soon">Liberado até 20/12/2026</span>
+            <h3>2. Arquivo Anual Completo (365 dias)</h3>
+            <ul class="check-list">
+              <li>Arquivo <strong>.ics</strong> completo de <strong>01/01 a 31/12/2027</strong> revisado em efemérides tropicais geocêntricas.</li>
+              <li>Todos os ingressos da Lua ao longo dos 12 meses com horário exato em <code>America/Sao_Paulo</code>.</li>
+              <li>Todas as 4 fases lunares mensais e os <strong>5 eclipses de 2027</strong>.</li>
+              <li>Ingressos planetários (Sol a Plutão) e inícios/fins de retrogradações, disponibilizados direto na sua área de membros.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Simples e sem aplicativo novo</span>
+          <h2>Pronto para usar em 3 minutos</h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="step-badge">1</div>
+            <h3>Baixe o arquivo .ics</h3>
+            <p>Logo após confirmar a compra na Hotmart, você baixa o arquivo de Janeiro/2027 + o Manual ilustrado (e o anual no dia 20/12).</p>
+          </div>
+          <div class="card">
+            <div class="step-badge">2</div>
+            <h3>Importe no Google Calendar</h3>
+            <p>Você cria uma agenda separada chamada <em>“O Céu de 2027”</em> e importa o arquivo em 4 cliques pelo navegador.</p>
+          </div>
+          <div class="card">
+            <div class="step-badge">3</div>
+            <h3>Acompanhe no seu ritmo</h3>
+            <p>Os eventos aparecem no celular junto da sua semana, com cor própria e sem poluir seus horários de reunião.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POSICIONAMENTO -->
+    <section class="section">
+      <div class="container-narrow">
+        <div class="manifesto">
+          <span class="eyebrow">O olhar da TearTe</span>
+          <p>
+            <strong>O Céu de 2027</strong> é uma ferramenta de observação simbólica e presença cotidiana. Ele não promete prever acontecimentos nem rotula dias como universalmente “bons” ou “ruins” — cada evento entrega leitura simbólica, potencial de expressão e uma pergunta para apoiar suas próprias escolhas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container-narrow">
+        <div class="section-header">
+          <span class="eyebrow">Dúvidas frequentes</span>
+          <h2>Tudo claro antes de comprar</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Funciona no iPhone e no Android?</summary>
+            <div class="faq-answer">
+              Sim! O arquivo é compatível com o aplicativo oficial do <strong>Google Calendar</strong> em Android e iPhone (e também com Apple Calendar/Outlook caso você importe lá). A importação inicial para o Google Calendar é feita pelo navegador no computador (ou no celular em “versão para computador”), e depois sincroniza automaticamente no app do seu telefone.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Por que vale a pena entrar na pré-venda agora?</summary>
+            <div class="faq-answer">
+              Você garante o valor de <strong>1ª edição (R$ 44)</strong>, já recebe hoje Janeiro/2027 pronto para testar e organizar a primeira virada lunar do ano, e no dia 20/12 recebe o arquivo anual completo (365 dias) na mesma área de membros sem pagar nada a mais.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>O calendário se mistura com meus compromissos pessoais?</summary>
+            <div class="faq-answer">
+              Não! No Manual ensinamos você a criar uma agenda separada (ex.: <em>O Céu de 2027</em>). Assim todos os eventos ficam como eventos de dia inteiro (sem bloquear horários de reuniões) e você pode ocultar ou mostrar a agenda com um toque.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Qual fuso horário e sistema astrológico são usados?</summary>
+            <div class="faq-answer">
+              Astrologia <strong>tropical geocêntrica</strong>, com todos os horários convertidos para <strong>America/Sao_Paulo (Horário de Brasília)</strong>. Em dias em que a Lua muda de signo, o título exibe ambos os signos e o horário exato da mudança.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>É uma assinatura sincronizada ou arquivo estático (.ics)?</summary>
+            <div class="faq-answer">
+              É um <strong>arquivo .ics estático</strong> — ou seja, você importa para sua agenda e ele é seu para consultar o ano inteiro sem depender de assinaturas mensais. Caso haja alguma atualização ou quando sair o arquivo anual completo em 20/12, disponibilizamos o novo arquivo na área de membros para você importar.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>E se eu tiver dificuldade ou não gostar?</summary>
+            <div class="faq-answer">
+              Você conta com o Manual passo a passo e tem <strong>7 dias de garantia incondicional</strong> pela Hotmart para pedir reembolso integral se não fizer sentido para você.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFERTA FINAL -->
+    <section class="section" id="oferta">
+      <div class="container-narrow">
+        <div class="offer-box">
+          <span class="eyebrow">1ª Edição • Pré-venda TearTe</span>
+          <h2>O Céu de 2027 — Planner Astrológico Digital</h2>
+
+          <div class="price-row">
+            <span class="price-currency">R$</span>
+            <span class="price-value">44</span>
+          </div>
+          <p class="price-note">Pagamento único (Pix ou Cartão) • Acesso imediato a Jan/2027 + Ano completo em 20/12</p>
+
+          <ul class="check-list" style="text-align:left; max-width:440px; margin: 0 auto 28px;">
+            <li>365 dias da Lua nos signos com horários de mudança em Brasília</li>
+            <li>Fases lunares, eclipses, retrogradações e ingressos planetários</li>
+            <li>Interpretações autorais TearTe otimizadas para leitura no celular</li>
+            <li>Manual de importação rápida + 7 dias de garantia Hotmart</li>
+          </ul>
+
+          <a href="#oferta" class="btn-primary js-checkout-cta" data-cta="offer-box">
+            Garantir O Céu de 2027 por R$ 44
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Autoria: Thaís Aguiar • TearTe — O Céu de 2027 (Planner Astrológico Digital) • Horário de referência: America/Sao_Paulo<br />
+      Compra segura processada pela Hotmart • Garantia incondicional de 7 dias • Entrega digital imediata (amostra Jan/2027 + ano completo até 20/12)
+    </div>
+  </footer>
+
+  <!-- BARRA FIXA MOBILE -->
+  <div class="mobile-sticky">
+    <div class="mobile-sticky-price">
+      <span>Pré-venda 2027</span>
+      <strong>R$ 44 <small style="font-weight:400; color:var(--muted);">(Jan hoje + Ano 20/12)</small></strong>
+    </div>
+    <a href="#oferta" class="btn-primary js-checkout-cta" data-cta="mobile-sticky">Garantir agora</a>
+  </div>
+
+  <!-- MODAL DE PRÉ-VISUALIZAÇÃO (quando CHECKOUT_URL ainda não foi preenchido) -->
+  <div class="modal-backdrop" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <span class="eyebrow">Ativação em andamento</span>
+      <h3 id="modal-title">Checkout em ativação final</h3>
+      <p>
+        O pagamento seguro via Hotmart (Pix e Cartão, com 7 dias de garantia) está em ativação final e ficará disponível para compra neste botão em instantes.
+      </p>
+      <button type="button" class="btn-secondary" id="close-modal">Entendi, fechar aviso</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

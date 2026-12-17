@@ -8,7 +8,7 @@
  */
 window.TEARTE_CONFIG = {
   CHECKOUT_URL: "https://pay.hotmart.com/B109033269P",
-  WHATSAPP_CONSULTA_URL: "",
+  WHATSAPP_CONSULTA_URL: "https://wa.me/5511986358824?text=Ol%C3%A1!%20Acabei%20de%20garantir%20O%20C%C3%A9u%20de%202027%20da%20TearTe%20e%20quero%20saber%20mais%20sobre%20a%20Consulta%20de%20Previs%C3%B5es%202027.",
   META_PIXEL_ID: "",
   GA4_ID: "",
   SITE_URL: "https://tataa90aguiar.github.io/plannerastral2027/"

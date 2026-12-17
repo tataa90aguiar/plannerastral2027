@@ -87,8 +87,8 @@
   });
   renderPreview("01");
 
-  // 2. Captura e persistência de UTMs para repasse automático ao checkout Hotmart
-  var UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "src", "sck"];
+  // 2. Captura e persistência de UTMs + Cupom VIP
+  var UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "src", "sck", "cupom", "offDiscount"];
   function getStoredParams() {
     var saved = {};
     try {
@@ -107,15 +107,45 @@
     return saved;
   }
 
+  var params = getStoredParams();
+  var activeCoupon = (params.cupom || params.offDiscount || "").trim().toUpperCase();
+  var isVip50 = activeCoupon === "PRIMEIRAS10";
+  var currentPrice = isVip50 ? 22 : 44;
+
+  // Ativa visual VIP de 50% OFF somente para quem chegar com ?cupom=PRIMEIRAS10
+  if (isVip50) {
+    var banner = document.getElementById("vip-banner");
+    if (banner) banner.classList.add("is-visible");
+
+    var heroPrice = document.querySelector(".js-hero-price");
+    if (heroPrice) heroPrice.textContent = "R$ 22 • 50% OFF VIP";
+
+    var strike = document.querySelector(".js-price-strike");
+    if (strike) strike.classList.add("is-visible");
+
+    var priceMain = document.querySelector(".js-price-main");
+    if (priceMain) priceMain.textContent = "22";
+
+    var priceNote = document.querySelector(".js-price-note");
+    if (priceNote) priceNote.textContent = "Cupom PRIMEIRAS10 (50% OFF) aplicado • Válido para as 10 primeiras compradoras";
+
+    var stickyLabel = document.querySelector(".js-sticky-label");
+    if (stickyLabel) stickyLabel.textContent = "VIP 50% OFF";
+
+    var stickyPrice = document.querySelector(".js-sticky-price");
+    if (stickyPrice) stickyPrice.textContent = "R$ 22";
+  }
+
   function buildCheckoutUrl(baseUrl, ctaOrigin) {
-    var params = getStoredParams();
     var url = new URL(baseUrl);
-    Object.keys(params).forEach(function (k) {
+    ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "src", "sck"].forEach(function (k) {
       if (params[k] && !url.searchParams.has(k)) {
         url.searchParams.set(k, params[k]);
       }
     });
-    // Hotmart usa `src` e `sck` para atribuir origem por canal/peça
+    if (activeCoupon && !url.searchParams.has("offDiscount")) {
+      url.searchParams.set("offDiscount", activeCoupon);
+    }
     if (!url.searchParams.has("src") && params.utm_source) {
       var srcParts = [params.utm_source, params.utm_content || ctaOrigin].filter(Boolean);
       url.searchParams.set("src", srcParts.join("_"));
@@ -126,7 +156,7 @@
     return url.toString();
   }
 
-  // 3. Carregamento opcional de Meta Pixel e GA4 quando configurados
+  // 3. Carregamento opcional de Meta Pixel e GA4
   if (cfg.META_PIXEL_ID) {
     !(function (f, b, e, v, n, t, s) {
       if (f.fbq) return;
@@ -148,7 +178,7 @@
     window.fbq("track", "PageView");
     window.fbq("track", "ViewContent", {
       content_name: "O Céu de 2027 - Pré-venda",
-      value: 44.0,
+      value: currentPrice,
       currency: "BRL"
     });
   }
@@ -179,6 +209,9 @@
   var ctaButtons = document.querySelectorAll(".js-checkout-cta");
   ctaButtons.forEach(function (btn) {
     var origin = btn.getAttribute("data-cta") || "cta";
+    if (isVip50 && origin !== "mobile-sticky") {
+      btn.textContent = "Garantir com 50% OFF — R$ 22";
+    }
     if (cfg.CHECKOUT_URL) {
       btn.setAttribute("href", buildCheckoutUrl(cfg.CHECKOUT_URL, origin));
       btn.setAttribute("target", "_blank");
@@ -187,10 +220,10 @@
 
     btn.addEventListener("click", function (ev) {
       if (typeof window.fbq === "function") {
-        window.fbq("track", "InitiateCheckout", { value: 44.0, currency: "BRL" });
+        window.fbq("track", "InitiateCheckout", { value: currentPrice, currency: "BRL" });
       }
       if (typeof window.gtag === "function") {
-        window.gtag("event", "begin_checkout", { value: 44.0, currency: "BRL", cta_origin: origin });
+        window.gtag("event", "begin_checkout", { value: currentPrice, currency: "BRL", cta_origin: origin });
       }
       if (!cfg.CHECKOUT_URL) {
         ev.preventDefault();
@@ -198,7 +231,4 @@
       }
     });
   });
-
-  // Inicializa UTMs na entrada da página
-  getStoredParams();
 })();

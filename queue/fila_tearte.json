@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-18T18:48:11.628432+00:00",
+  "updated_at": "2026-12-18T19:45:21.011997+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -253,14 +253,21 @@
       "id": "th_thc4",
       "channel": "threads",
       "scheduled_at": "2026-12-18T16:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc4_luanova_07_jan_2027",
       "aesthetic": "texto_autoral",
       "transit_source": "jan2027_previa",
       "angle": "luanova_07_jan_2027",
       "utm_content": "thc4_luanova_07_jan_2027",
       "texto": "07/01/2027 junta dois movimentos lindos no mesmo dia: Vênus (A Musa) entra em Sagitário às 05h53 e a Lua Nova (A Guardiã) nasce em Capricórnio às 17h24.\n\nDesejo de expandir com chão para sustentar.\n\nNão é sobre prever o futuro — é usar o céu como chave de investigação para sua rotina.",
-      "comentario": "Veja esse dia real por dentro no celular e garanta O Céu de 2027 (R$ 44 + bônus Newsletter): https://tataa90aguiar.github.io/plannerastral2027/thc4"
+      "comentario": "Veja esse dia real por dentro no celular e garanta O Céu de 2027 (R$ 44 + bônus Newsletter): https://tataa90aguiar.github.io/plannerastral2027/thc4",
+      "published_at": "2026-12-18T19:45:21.011945+00:00",
+      "result": {
+        "post_id": "18475315567142129",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhGiMqhnZSV",
+        "reply_id": "18083573954412232",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhGiOBOHWxE"
+      }
     },
     {
       "id": "th_thc5",

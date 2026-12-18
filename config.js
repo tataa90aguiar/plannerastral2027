@@ -8,8 +8,8 @@
  */
 window.TEARTE_CONFIG = {
   CHECKOUT_URL: "https://pay.hotmart.com/B109033269P",
-  WHATSAPP_TAROT_URL: "https://wa.me/5511986358824?text=Ol%C3%A1!%20Acabei%20de%20garantir%20O%20C%C3%A9u%20de%202027%20da%20TearTe%20e%20tenho%20interesse%20na%20Leitura%20de%20Tarot%202027%20(R%24%2098)%20por%20%C3%A1udio%2Ftexto%20no%20WhatsApp.",
-  WHATSAPP_CONSULTA_URL: "https://wa.me/5511986358824?text=Ol%C3%A1!%20Acabei%20de%20garantir%20O%20C%C3%A9u%20de%202027%20da%20TearTe%20e%20quero%20saber%20mais%20sobre%20a%20Consulta%20Online%20de%201h%20(Previs%C3%A3o%20Astrol%C3%B3gica%20%2B%203%20perguntas%20no%20Tarot%20%E2%80%94%20R%24%20149).",
+  WHATSAPP_TAROT_URL: "https://wa.me/5511986358824?text=Ol%C3%A1!%20Acabei%20de%20garantir%20O%20C%C3%A9u%20de%202027%20da%20TEARTE%20e%20tenho%20interesse%20na%20Leitura%20de%20Tarot%202027%20(R%24%2098)%20por%20%C3%A1udio%2Ftexto%20no%20WhatsApp.",
+  WHATSAPP_CONSULTA_URL: "https://wa.me/5511986358824?text=Ol%C3%A1!%20Acabei%20de%20garantir%20O%20C%C3%A9u%20de%202027%20da%20TEARTE%20e%20quero%20saber%20mais%20sobre%20a%20Consulta%20Online%20de%201h%20(Previs%C3%A3o%20Astrol%C3%B3gica%20%2B%203%20perguntas%20no%20Tarot%20%E2%80%94%20R%24%20149).",
   META_PIXEL_ID: "1529954098946861",
   GA4_ID: "",
   SITE_URL: "https://tataa90aguiar.github.io/plannerastral2027/"

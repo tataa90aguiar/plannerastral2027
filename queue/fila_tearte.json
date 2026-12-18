@@ -1,13 +1,13 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-18T22:49:10.851748+00:00",
+  "updated_at": "2026-12-18T22:52:19.926698+00:00",
   "items": [
     {
       "id": "ig_ab1",
       "channel": "instagram_carousel",
       "scheduled_at": "2026-12-18T14:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "ab_c1_estetica_a_dez18",
       "aesthetic": "almanaque_claro_svg",
       "transit_source": "dez2026_hoje",
@@ -21,20 +21,27 @@
         "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/c1_estetica_a_dez18/slide_05.jpg",
         "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/c1_estetica_a_dez18/slide_06.jpg"
       ],
-      "caption": "Hoje (18/12) a Lua Crescente em Áries conversa com o Sol em Sagitário.\n\nPara quem vive de atender, ensinar ou criar pela própria agenda, esse trânsito traz energia de começo — mas sem direção vira dez abas abertas e cansaço.\n\nEm O Céu de 2027, traduzimos cada movimento em chave prática dentro do seu Google Calendar (sem bloquear horários), com leitura da Thaís Aguiar + Bônus da Newsletter Mensal de Planejamento Criativo.\n\n✦ 1ª edição por R$ 44 (pagamento único): Janeiro/2027 na hora + 365 dias em 20/12.\n👉 Garanta pelo link na bio (@tearteastrologia) ou comente CEU que eu te envio!"
+      "caption": "Hoje (18/12) a Lua Crescente em Áries conversa com o Sol em Sagitário.\n\nPara quem vive de atender, ensinar ou criar pela própria agenda, esse trânsito traz energia de começo — mas sem direção vira dez abas abertas e cansaço.\n\nEm O Céu de 2027, traduzimos cada movimento em chave prática dentro do seu Google Calendar (sem bloquear horários), com leitura da Thaís Aguiar + Bônus da Newsletter Mensal de Planejamento Criativo.\n\n✦ 1ª edição por R$ 44 (pagamento único): Janeiro/2027 na hora + 365 dias em 20/12.\n👉 Garanta pelo link na bio (@tearteastrologia) ou comente CEU que eu te envio!",
+      "published_at": "2026-12-18T22:52:09.274894+00:00",
+      "result": {
+        "media_id": "18139191656506675",
+        "permalink": "https://www.instagram.com/p/DhG3mOQGhXC/"
+      }
     },
     {
       "id": "fb_ab1",
       "channel": "facebook_page",
       "scheduled_at": "2026-12-18T14:00:00-03:00",
-      "status": "pending",
+      "status": "error",
       "experiment_id": "ab_c1_estetica_a_dez18",
       "aesthetic": "almanaque_claro_svg",
       "transit_source": "dez2026_hoje",
       "angle": "impulso_criativo_hoje",
       "utm_content": "ab_c1_estetica_a_dez18",
       "message": "Hoje (18/12) a Lua Crescente em Áries acende a coragem de destravar projetos — e pede direção para quem trabalha com a própria agenda.\n\nEm O Céu de 2027 (TearTe), colocamos os 365 dias da Lua, viradas em Brasília, fases, eclipses e leituras autorais da Thaís Aguiar direto no seu Google Calendar + Bônus da Newsletter Mensal de Planejamento Criativo.\n\nPré-venda 1ª edição por R$ 44 (Jan/2027 na hora + 365 dias dia 20/12):",
-      "link": "https://tataa90aguiar.github.io/plannerastral2027/ab1"
+      "link": "https://tataa90aguiar.github.io/plannerastral2027/ab1",
+      "last_error": "HTTP 403 em https://graph.facebook.com/v22.0/196760126863412/feed: {\"error\":{\"message\":\"(#200) If posting to a group, requires app being installed in the group, and \\\\\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\\\\n          and pages_manage_posts permission with page token; If posting to a page, \\\\\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\\\\n          sufficient administrative permission\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"AE8u7WOFYd_Pg99HJJxRYPz\"}}",
+      "failed_at": "2026-12-18T22:52:10.164661+00:00"
     },
     {
       "id": "ig_ab2",
@@ -144,13 +151,17 @@
       "id": "ig_st1",
       "channel": "instagram_story",
       "scheduled_at": "2026-12-18T15:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "st1_story_aries_hoje",
       "aesthetic": "almanaque_claro_svg",
       "transit_source": "dez2026_hoje",
       "angle": "story_aries_hoje",
       "utm_content": "st1_story_aries_hoje",
-      "image_url": "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/stories/story_c1.jpg"
+      "image_url": "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/stories/story_c1.jpg",
+      "published_at": "2026-12-18T22:52:19.926652+00:00",
+      "result": {
+        "media_id": "18353610889251297"
+      }
     },
     {
       "id": "ig_st2",

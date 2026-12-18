@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-18T19:45:21.011997+00:00",
+  "updated_at": "2026-12-18T20:37:54.924230+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -273,14 +273,21 @@
       "id": "th_thc5",
       "channel": "threads",
       "scheduled_at": "2026-12-18T17:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc5_conversa_agenda_real",
       "aesthetic": "texto_autoral",
       "transit_source": "dez2026_hoje",
       "angle": "conversa_agenda_real",
       "utm_content": "thc5_conversa_agenda_real",
       "texto": "Quem vive da própria agenda já percebeu: você não produz igual em uma Lua em Áries e em uma Lua em Touro.\n\nQuando a gente para de cobrar ritmo linear e começa a observar os ciclos, a criação flui sem tanta culpa.\n\nVocê já acompanha o signo da Lua no seu planejamento semanal?",
-      "comentario": "Se quiser experimentar direto no seu Google Calendar em 2027 (sem baixar app novo), a 1ª edição está por R$ 44: https://tataa90aguiar.github.io/plannerastral2027/thc5"
+      "comentario": "Se quiser experimentar direto no seu Google Calendar em 2027 (sem baixar app novo), a 1ª edição está por R$ 44: https://tataa90aguiar.github.io/plannerastral2027/thc5",
+      "published_at": "2026-12-18T20:37:54.924178+00:00",
+      "result": {
+        "post_id": "18063355433802316",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhGoNkQGoxl",
+        "reply_id": "18103706771216440",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhGoPDgmoXs"
+      }
     },
     {
       "id": "th_thc6",

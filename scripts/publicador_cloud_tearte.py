@@ -26,7 +26,7 @@ QUEUE_PATH = SITE_DIR / "queue" / "fila_tearte.json"
 THREADS_BASE = "https://graph.threads.net/v1.0"
 META_BASE = "https://graph.facebook.com/v22.0"
 
-SUPPORTED_CHANNELS = ("threads", "instagram_carousel", "instagram_story", "facebook_page")
+SUPPORTED_CHANNELS = ("threads", "instagram_carousel", "instagram_story")
 
 
 def _http_json(method: str, url: str, params: dict | None = None, data: dict | None = None) -> dict:

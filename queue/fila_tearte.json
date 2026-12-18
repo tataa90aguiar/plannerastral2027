@@ -1,13 +1,13 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-18T16:39:54.681588+00:00",
+  "updated_at": "2026-12-18T17:38:58.690313+00:00",
   "items": [
     {
       "id": "ig_ab1",
       "channel": "instagram_carousel",
       "scheduled_at": "2026-12-18T14:00:00-03:00",
-      "status": "pending",
+      "status": "error",
       "experiment_id": "ab_c1_estetica_a_dez18",
       "aesthetic": "almanaque_claro_svg",
       "transit_source": "dez2026_hoje",
@@ -21,20 +21,24 @@
         "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/c1_estetica_a_dez18/slide_05.jpg",
         "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/c1_estetica_a_dez18/slide_06.jpg"
       ],
-      "caption": "Hoje (18/12) a Lua Crescente em Áries conversa com o Sol em Sagitário.\n\nPara quem vive de atender, ensinar ou criar pela própria agenda, esse trânsito traz energia de começo — mas sem direção vira dez abas abertas e cansaço.\n\nEm O Céu de 2027, traduzimos cada movimento em chave prática dentro do seu Google Calendar (sem bloquear horários), com leitura da Thaís Aguiar + Bônus da Newsletter Mensal de Planejamento Criativo.\n\n✦ 1ª edição por R$ 44 (pagamento único): Janeiro/2027 na hora + 365 dias em 20/12.\n👉 Garanta pelo link na bio (@tearteastrologia) ou comente CEU que eu te envio!"
+      "caption": "Hoje (18/12) a Lua Crescente em Áries conversa com o Sol em Sagitário.\n\nPara quem vive de atender, ensinar ou criar pela própria agenda, esse trânsito traz energia de começo — mas sem direção vira dez abas abertas e cansaço.\n\nEm O Céu de 2027, traduzimos cada movimento em chave prática dentro do seu Google Calendar (sem bloquear horários), com leitura da Thaís Aguiar + Bônus da Newsletter Mensal de Planejamento Criativo.\n\n✦ 1ª edição por R$ 44 (pagamento único): Janeiro/2027 na hora + 365 dias em 20/12.\n👉 Garanta pelo link na bio (@tearteastrologia) ou comente CEU que eu te envio!",
+      "last_error": "HTTP 400 em https://graph.facebook.com/v22.0/17841478596512794/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ar7CMphXBrUWl-vx79-L3fd\"}}",
+      "failed_at": "2026-12-18T17:38:36.865286+00:00"
     },
     {
       "id": "fb_ab1",
       "channel": "facebook_page",
       "scheduled_at": "2026-12-18T14:00:00-03:00",
-      "status": "pending",
+      "status": "error",
       "experiment_id": "ab_c1_estetica_a_dez18",
       "aesthetic": "almanaque_claro_svg",
       "transit_source": "dez2026_hoje",
       "angle": "impulso_criativo_hoje",
       "utm_content": "ab_c1_estetica_a_dez18",
       "message": "Hoje (18/12) a Lua Crescente em Áries acende a coragem de destravar projetos — e pede direção para quem trabalha com a própria agenda.\n\nEm O Céu de 2027 (TearTe), colocamos os 365 dias da Lua, viradas em Brasília, fases, eclipses e leituras autorais da Thaís Aguiar direto no seu Google Calendar + Bônus da Newsletter Mensal de Planejamento Criativo.\n\nPré-venda 1ª edição por R$ 44 (Jan/2027 na hora + 365 dias dia 20/12):",
-      "link": "https://tataa90aguiar.github.io/plannerastral2027/ab1"
+      "link": "https://tataa90aguiar.github.io/plannerastral2027/ab1",
+      "last_error": "HTTP 403 em https://graph.facebook.com/v22.0/196760126863412/feed: {\"error\":{\"message\":\"(#200) If posting to a group, requires app being installed in the group, and \\\\\\n          either publish_to_groups permission with user token, or both pages_read_engagement \\\\\\n          and pages_manage_posts permission with page token; If posting to a page, \\\\\\n          requires both pages_read_engagement and pages_manage_posts as an admin with \\\\\\n          sufficient administrative permission\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A_qplsnpAAk_8OGTsrebgqT\"}}",
+      "failed_at": "2026-12-18T17:38:37.744699+00:00"
     },
     {
       "id": "ig_ab2",
@@ -207,14 +211,21 @@
       "id": "th_thc2",
       "channel": "threads",
       "scheduled_at": "2026-12-18T14:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc2_dor_esquecer_lua",
       "aesthetic": "texto_autoral",
       "transit_source": "dez2026_hoje",
       "angle": "dor_esquecer_lua",
       "utm_content": "thc2_dor_esquecer_lua",
       "texto": "A Lua muda de signo a cada ~2 dias e meio — às vezes às 07h da manhã, às vezes às 17h30.\n\nTentar acompanhar isso de cabeça no meio de atendimentos e aulas quase sempre falha.\n\nPor isso O Céu de 2027 joga cada virada direto no topo do seu Google Calendar em horário de Brasília.",
-      "comentario": "Deixei 4 dias reais de Janeiro/2027 abertos para ver como fica no celular (pré-venda R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc2"
+      "comentario": "Deixei 4 dias reais de Janeiro/2027 abertos para ver como fica no celular (pré-venda R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc2",
+      "published_at": "2026-12-18T17:38:58.690266+00:00",
+      "result": {
+        "post_id": "18104760191386853",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhGTvYtIZiq",
+        "reply_id": "18157637293559145",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhGTwnLoSUa"
+      }
     },
     {
       "id": "th_thc3",

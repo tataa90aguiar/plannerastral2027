@@ -1,0 +1,63 @@
+name: TearTe Publicador 24x7
+
+on:
+  schedule:
+    # A cada hora às :05 entre 09h05 e 21h05 (America/Sao_Paulo = UTC-3 -> 12..23,0 UTC)
+    - cron: "5 12-23,0 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Simular execução sem publicar nas redes"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tearte-publicador-24x7
+  cancel-in-progress: false
+
+jobs:
+  publish-queue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run TearTe Cloud Publisher
+        id: pub
+        continue-on-error: true
+        env:
+          THREADS_ACCESS_TOKEN_TEARTE: ${{ secrets.THREADS_ACCESS_TOKEN_TEARTE }}
+          META_ACCESS_TOKEN_TEARTE: ${{ secrets.META_ACCESS_TOKEN_TEARTE }}
+          FB_PAGE_ID_TEARTE: ${{ secrets.FB_PAGE_ID_TEARTE }}
+          IG_USER_ID_TEARTE: ${{ secrets.IG_USER_ID_TEARTE }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python scripts/publicador_cloud_tearte.py --dry-run
+          else
+            python scripts/publicador_cloud_tearte.py
+          fi
+
+      - name: Commit updated queue state
+        if: always()
+        run: |
+          if ! git diff --quiet queue/fila_tearte.json; then
+            git config user.name "TearTe Automation"
+            git config user.email "automation@tearte.local"
+            git add queue/fila_tearte.json
+            git commit -m "[skip ci] chore: record TearTe queue publication status"
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Fail job if any channel errored
+        if: steps.pub.outcome == 'failure'
+        run: exit 1

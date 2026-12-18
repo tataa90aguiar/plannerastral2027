@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-18T12:15:00-03:00",
+  "updated_at": "2026-12-18T16:39:54.681588+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -187,14 +187,21 @@
       "id": "th_thc1",
       "channel": "threads",
       "scheduled_at": "2026-12-18T13:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc1_missao_tearte_agenda",
       "aesthetic": "texto_autoral",
       "transit_source": "dez2026_hoje",
       "angle": "missao_tearte_agenda",
       "utm_content": "thc1_missao_tearte_agenda",
       "texto": "Hoje (18/12) a Lua Crescente em Áries acende aquela vontade de começar tudo ao mesmo tempo.\n\nPara quem trabalha com a própria agenda (professoras, terapeutas, criativas), o segredo não é correr — é escolher 1 corte honesto no dia.\n\nNa TearTe, nossa missão é manter você no fluxo da criação, de forma natural.",
-      "comentario": "Colocamos os 365 dias de 2027 no Google Calendar com leitura da Thaís Aguiar + bônus da Newsletter mensal criativa (R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc1"
+      "comentario": "Colocamos os 365 dias de 2027 no Google Calendar com leitura da Thaís Aguiar + bônus da Newsletter mensal criativa (R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc1",
+      "published_at": "2026-12-18T16:39:54.681540+00:00",
+      "result": {
+        "post_id": "18123625523048986",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhGM-exFCOU",
+        "reply_id": "18002977544830656",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhGM_zKFAPk"
+      }
     },
     {
       "id": "th_thc2",

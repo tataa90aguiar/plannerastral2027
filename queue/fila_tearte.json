@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-18T17:38:58.690313+00:00",
+  "updated_at": "2026-12-18T18:48:11.628432+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -143,13 +143,15 @@
       "id": "ig_st1",
       "channel": "instagram_story",
       "scheduled_at": "2026-12-18T15:00:00-03:00",
-      "status": "pending",
+      "status": "error",
       "experiment_id": "st1_story_aries_hoje",
       "aesthetic": "almanaque_claro_svg",
       "transit_source": "dez2026_hoje",
       "angle": "story_aries_hoje",
       "utm_content": "st1_story_aries_hoje",
-      "image_url": "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/stories/story_c1.jpg"
+      "image_url": "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/stories/story_c1.jpg",
+      "last_error": "HTTP 400 em https://graph.facebook.com/v22.0/17841478596512794/media: {\"error\":{\"message\":\"(#10) Requires instagram_content_publish permission to manage the object\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxZjvvaViQdnjjbvPmjQcWu\"}}",
+      "failed_at": "2026-12-18T18:47:48.312114+00:00"
     },
     {
       "id": "ig_st2",
@@ -231,14 +233,21 @@
       "id": "th_thc3",
       "channel": "threads",
       "scheduled_at": "2026-12-18T15:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc3_virada_01_jan_2027",
       "aesthetic": "texto_autoral",
       "transit_source": "jan2027_previa",
       "angle": "virada_01_jan_2027",
       "utm_content": "thc3_virada_01_jan_2027",
       "texto": "Em 01/01/2027, o ano abre com Lua em Libra virando para Escorpião às 07h16 (Brasília).\n\nEscorpião pede entrega honesta ao que importa — menos vitrine, mais verdade no que você quer criar em 2027.\n\nNo planner O Céu de 2027, cada evento já traz leitura simbólica e uma pergunta prática do dia.",
-      "comentario": "Você garante por R$ 44 e já baixa Janeiro/2027 hoje + recebe os 365 dias dia 20/12 + Newsletter mensal criativa: https://tataa90aguiar.github.io/plannerastral2027/thc3"
+      "comentario": "Você garante por R$ 44 e já baixa Janeiro/2027 hoje + recebe os 365 dias dia 20/12 + Newsletter mensal criativa: https://tataa90aguiar.github.io/plannerastral2027/thc3",
+      "published_at": "2026-12-18T18:48:11.628385+00:00",
+      "result": {
+        "post_id": "18117443453622157",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhGbp-0oxGx",
+        "reply_id": "18135144436865561",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhGbrT7I74T"
+      }
     },
     {
       "id": "th_thc4",

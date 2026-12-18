@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-18T20:37:54.924230+00:00",
+  "updated_at": "2026-12-18T21:38:33.960439+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -293,14 +293,21 @@
       "id": "th_thc6",
       "channel": "threads",
       "scheduled_at": "2026-12-18T18:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc6_marte_retrogrado_10_jan",
       "aesthetic": "texto_autoral",
       "transit_source": "jan2027_previa",
       "angle": "marte_retrogrado_10_jan",
       "utm_content": "thc6_marte_retrogrado_10_jan",
       "texto": "Logo em 10/01/2027 às 09h59 (Brasília), Marte inicia retrogradação em Virgem.\n\nO Guerreiro recolhe o impulso para dentro: menos força bruta, mais ajuste fino de método e limites na agenda.\n\nPara quem atende e cria, saber disso na semana certa evita muito desgaste à toa.",
-      "comentario": "Esse trânsito já entra no seu Google Calendar com leitura da Thaís Aguiar + pergunta de investigação (R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc6"
+      "comentario": "Esse trânsito já entra no seu Google Calendar com leitura da Thaís Aguiar + pergunta de investigação (R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc6",
+      "published_at": "2026-12-18T21:38:33.960383+00:00",
+      "result": {
+        "post_id": "18360722611284654",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhGvJ5nI3uc",
+        "reply_id": "18106310045547701",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhGvLQWI_Qb"
+      }
     },
     {
       "id": "th_thc7",

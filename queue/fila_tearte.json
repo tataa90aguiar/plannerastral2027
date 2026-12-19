@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-19T15:35:48.963785+00:00",
+  "updated_at": "2026-12-19T17:31:35.856989+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -125,7 +125,7 @@
       "id": "ig_ab4",
       "channel": "instagram_carousel",
       "scheduled_at": "2026-12-19T14:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "ab_c4_estetica_b_luanova27",
       "aesthetic": "noturno_chiaroscuro",
       "transit_source": "jan2027_previa",
@@ -139,7 +139,12 @@
         "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/c4_estetica_b_luanova27/slide_05.jpg",
         "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/c4_estetica_b_luanova27/slide_06.jpg"
       ],
-      "caption": "Em 07/01/2027, Vênus entra em Sagitário às 05h53 e nasce a primeira Lua Nova do ano em Capricórnio às 17h24.\n\nA Musa expande o desejo; A Guardiã pede chão e estrutura. É a combinação perfeita para quem ensina, atende e cria tirar planos do papel sem rigidez.\n\nO Céu de 2027 (R$ 44) organiza os 365 dias no seu Google Calendar + Bônus Newsletter Mensal de Planejamento Criativo pelos Astros.\n\n👉 Garanta no link da bio (@tearteastrologia) ou comente CEU!"
+      "caption": "Em 07/01/2027, Vênus entra em Sagitário às 05h53 e nasce a primeira Lua Nova do ano em Capricórnio às 17h24.\n\nA Musa expande o desejo; A Guardiã pede chão e estrutura. É a combinação perfeita para quem ensina, atende e cria tirar planos do papel sem rigidez.\n\nO Céu de 2027 (R$ 44) organiza os 365 dias no seu Google Calendar + Bônus Newsletter Mensal de Planejamento Criativo pelos Astros.\n\n👉 Garanta no link da bio (@tearteastrologia) ou comente CEU!",
+      "published_at": "2026-12-19T17:31:16.306895+00:00",
+      "result": {
+        "media_id": "18118794416349087",
+        "permalink": "https://www.instagram.com/p/DhI3rJmDBRa/"
+      }
     },
     {
       "id": "fb_ab4",
@@ -473,14 +478,21 @@
       "id": "th_thc14",
       "channel": "threads",
       "scheduled_at": "2026-12-19T14:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc14_enquete_ritmo_criadora",
       "aesthetic": "texto_autoral",
       "transit_source": "dez2026_hoje",
       "angle": "enquete_ritmo_criadora",
       "utm_content": "thc14_enquete_ritmo_criadora",
       "texto": "Para quem atende, ensina ou cria: o que mais te ajuda quando você olha o céu da semana?\n\n1. Saber quando a Lua muda de signo\n2. Enxergar Lua Nova e Cheia para lançar/colher\n3. Ter aviso de retrogradações para revisar processos\n4. Uma pergunta prática para guiar o dia",
-      "comentario": "Em O Céu de 2027 reunimos os 4 dentro do Google Calendar + bônus Newsletter mensal (R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc14"
+      "comentario": "Em O Céu de 2027 reunimos os 4 dentro do Google Calendar + bônus Newsletter mensal (R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc14",
+      "published_at": "2026-12-19T17:31:35.856940+00:00",
+      "result": {
+        "post_id": "17905773582682383",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhI3sWqlGQ3",
+        "reply_id": "18096192167296113",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhI3thMlLPa"
+      }
     },
     {
       "id": "th_thc15",

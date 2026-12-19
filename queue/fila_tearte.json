@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-19T17:31:35.856989+00:00",
+  "updated_at": "2026-12-19T19:36:50.594249+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -498,14 +498,21 @@
       "id": "th_thc15",
       "channel": "threads",
       "scheduled_at": "2026-12-19T16:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc15_falta_1h30_virada_touro",
       "aesthetic": "texto_autoral",
       "transit_source": "dez2026_hoje",
       "angle": "falta_1h30_virada_touro",
       "utm_content": "thc15_falta_1h30_virada_touro",
       "texto": "Daqui a pouco, às 17h30 (Brasília), a Lua ingressa em Touro.\n\nSe o sábado pediu correria até aqui, experimente usar o fim da tarde para desacelerar e organizar a base da semana com calma.\n\nAmanhã (20/12), liberamos os 365 dias completos de O Céu de 2027 na Hotmart!",
-      "comentario": "Garanta ainda hoje por R$ 44 e já teste Janeiro/2027 na hora + bônus Newsletter: https://tataa90aguiar.github.io/plannerastral2027/thc15"
+      "comentario": "Garanta ainda hoje por R$ 44 e já teste Janeiro/2027 na hora + bônus Newsletter: https://tataa90aguiar.github.io/plannerastral2027/thc15",
+      "published_at": "2026-12-19T19:36:50.594203+00:00",
+      "result": {
+        "post_id": "17963352126018286",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhJGBZNmkc9",
+        "reply_id": "18010760699793277",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhJGCtKGmz3"
+      }
     },
     {
       "id": "th_thc16",

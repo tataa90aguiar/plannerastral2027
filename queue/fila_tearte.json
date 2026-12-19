@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-18T23:31:32.261096+00:00",
+  "updated_at": "2026-12-19T00:56:46.991301+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -369,14 +369,21 @@
       "id": "th_thc9",
       "channel": "threads",
       "scheduled_at": "2026-12-18T21:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc9_oferta_transparencia_c1",
       "aesthetic": "texto_autoral",
       "transit_source": "dez2026_hoje",
       "angle": "oferta_transparencia_c1",
       "utm_content": "thc9_oferta_transparencia_c1",
       "texto": "Fechando o dia com um lembrete honesto da TearTe:\n\nAmanhã (19) é o último dia da pré-venda antes da entrega do arquivo anual de 365 dias (20/12).\n\nQuem entra hoje por R$ 44 já testa Janeiro/2027 agora, recebe os 365 dias dia 20/12 e leva a Newsletter criativa mensal de bônus.",
-      "comentario": "Link oficial com exemplos reais e Manual PDF em 3 passos: https://tataa90aguiar.github.io/plannerastral2027/thc9"
+      "comentario": "Link oficial com exemplos reais e Manual PDF em 3 passos: https://tataa90aguiar.github.io/plannerastral2027/thc9",
+      "published_at": "2026-12-19T00:56:46.991251+00:00",
+      "result": {
+        "post_id": "18024153230964141",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhHF1xkmDq7",
+        "reply_id": "18121909958101358",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhHF3HvGFL1"
+      }
     },
     {
       "id": "th_thc10",

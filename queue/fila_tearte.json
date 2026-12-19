@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-19T14:35:21.264532+00:00",
+  "updated_at": "2026-12-19T15:35:48.963785+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -453,14 +453,21 @@
       "id": "th_thc13",
       "channel": "threads",
       "scheduled_at": "2026-12-19T12:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc13_eclipses_2027_planejamento",
       "aesthetic": "texto_autoral",
       "transit_source": "jan2027_previa",
       "angle": "eclipses_2027_planejamento",
       "utm_content": "thc13_eclipses_2027_planejamento",
       "texto": "2027 terá 5 eclipses (2 solares e 3 lunares) já mapeados no horário oficial de Brasília.\n\nPara quem planeja turmas, lançamentos ou ciclos de atendimento ao longo do ano, enxergar essas janelas direto na agenda muda o nível de clareza.\n\nTudo dentro do Google Calendar que você já usa.",
-      "comentario": "Veja o que entra em O Céu de 2027 (Jan imediato + ano completo amanhã dia 20/12, R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc13"
+      "comentario": "Veja o que entra em O Céu de 2027 (Jan imediato + ano completo amanhã dia 20/12, R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc13",
+      "published_at": "2026-12-19T15:35:48.963747+00:00",
+      "result": {
+        "post_id": "18107824199452681",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhIqcHIlWjx",
+        "reply_id": "18024166166955067",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhIqdbElVYe"
+      }
     },
     {
       "id": "th_thc14",

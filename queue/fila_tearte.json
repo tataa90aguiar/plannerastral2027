@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-19T19:36:50.594249+00:00",
+  "updated_at": "2026-12-19T20:36:20.557999+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -211,13 +211,17 @@
       "id": "ig_st4",
       "channel": "instagram_story",
       "scheduled_at": "2026-12-19T17:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "st4_story_luanova_jan27",
       "aesthetic": "noturno_chiaroscuro",
       "transit_source": "jan2027_previa",
       "angle": "story_luanova_jan27",
       "utm_content": "st4_story_luanova_jan27",
-      "image_url": "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/stories/story_c4.jpg"
+      "image_url": "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/stories/story_c4.jpg",
+      "published_at": "2026-12-19T20:36:20.557947+00:00",
+      "result": {
+        "media_id": "17961319914321923"
+      }
     },
     {
       "id": "th_thc1",

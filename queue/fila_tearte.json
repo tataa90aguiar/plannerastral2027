@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-19T13:41:28.299991+00:00",
+  "updated_at": "2026-12-19T14:35:21.264532+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -438,14 +438,16 @@
       "id": "th_thc12",
       "channel": "threads",
       "scheduled_at": "2026-12-19T11:00:00-03:00",
-      "status": "pending",
+      "status": "error",
       "experiment_id": "thc12_chave_nao_sentenca",
       "aesthetic": "texto_autoral",
       "transit_source": "dez2026_hoje",
       "angle": "chave_nao_sentenca",
       "utm_content": "thc12_chave_nao_sentenca",
       "texto": "Na TearTe, a gente não rotula dias como \"bons\" ou \"ruins\" e nem promete previsões fechadas.\n\nCada símbolo astrológico é uma chave de investigação: que função está ativa hoje e como você pode dialogar com ela na sua rotina de trabalho e criação?\n\nÉ isso que colocamos em cada dia de O Céu de 2027.",
-      "comentario": "Confira 4 leituras reais da Thaís Aguiar abertas na página (R$ 44 pagamento único): https://tataa90aguiar.github.io/plannerastral2027/thc12"
+      "comentario": "Confira 4 leituras reais da Thaís Aguiar abertas na página (R$ 44 pagamento único): https://tataa90aguiar.github.io/plannerastral2027/thc12",
+      "last_error": "HTTP 400 em https://graph.threads.net/v1.0/29613864054901649/threads_publish: {\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":4279047,\"is_transient\":false,\"error_user_msg\":\"The post you're trying to publish has an invalid link attachment.\",\"error_user_title\":\"Invalid Link Attachment\",\"fbtrace_id\":\"ApqyheAVGhjFcwLt09mJrA4\"}}",
+      "failed_at": "2026-12-19T14:35:21.264473+00:00"
     },
     {
       "id": "th_thc13",

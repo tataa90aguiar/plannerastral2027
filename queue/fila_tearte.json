@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-19T00:56:46.991301+00:00",
+  "updated_at": "2026-12-19T12:47:06.356318+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -87,7 +87,7 @@
       "id": "ig_ab3",
       "channel": "instagram_carousel",
       "scheduled_at": "2026-12-19T09:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "ab_c3_estetica_a_virada19",
       "aesthetic": "almanaque_claro_svg",
       "transit_source": "dez2026_hoje",
@@ -101,7 +101,12 @@
         "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/c3_estetica_a_virada19/slide_05.jpg",
         "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/c3_estetica_a_virada19/slide_06.jpg"
       ],
-      "caption": "Hoje (19/12) às 17h30 (horário de Brasília), a Lua muda de Áries para Touro.\n\nVocê sai da faísca de iniciar e entra no ritmo de dar corpo, acabamento e constância ao que cria. Acompanhar essas viradas no topo do Google Calendar tira o peso de tentar lembrar tudo de cabeça.\n\nNa TearTe, nossa missão é facilitar a criadora a se manter no fluxo de forma natural. Em O Céu de 2027 (R$ 44), você já testa Janeiro hoje e recebe os 365 dias amanhã (20/12) + Bônus Newsletter Mensal.\n\n👉 Link na bio (@tearteastrologia)!"
+      "caption": "Hoje (19/12) às 17h30 (horário de Brasília), a Lua muda de Áries para Touro.\n\nVocê sai da faísca de iniciar e entra no ritmo de dar corpo, acabamento e constância ao que cria. Acompanhar essas viradas no topo do Google Calendar tira o peso de tentar lembrar tudo de cabeça.\n\nNa TearTe, nossa missão é facilitar a criadora a se manter no fluxo de forma natural. Em O Céu de 2027 (R$ 44), você já testa Janeiro hoje e recebe os 365 dias amanhã (20/12) + Bônus Newsletter Mensal.\n\n👉 Link na bio (@tearteastrologia)!",
+      "published_at": "2026-12-19T12:46:47.176542+00:00",
+      "result": {
+        "media_id": "17894904114620996",
+        "permalink": "https://www.instagram.com/p/DhIXHCrHaTT/"
+      }
     },
     {
       "id": "fb_ab3",
@@ -389,14 +394,21 @@
       "id": "th_thc10",
       "channel": "threads",
       "scheduled_at": "2026-12-19T09:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc10_virada_19_dez_17h30",
       "aesthetic": "texto_autoral",
       "transit_source": "dez2026_hoje",
       "angle": "virada_19_dez_17h30",
       "utm_content": "thc10_virada_19_dez_17h30",
       "texto": "Hoje (19/12) a Lua começa em Áries e vira para Touro às 17h30 (horário de Brasília).\n\nO movimento sai da pressa de abrir e desce para o prazer de sustentar e dar acabamento.\n\nNo planner O Céu de 2027, todas as viradas lunares do ano já chegam convertidas para Brasília.",
-      "comentario": "Veja como aparece no Google Calendar por R$ 44 (Jan na hora + 365 dias amanhã 20/12): https://tataa90aguiar.github.io/plannerastral2027/thc10"
+      "comentario": "Veja como aparece no Google Calendar por R$ 44 (Jan na hora + 365 dias amanhã 20/12): https://tataa90aguiar.github.io/plannerastral2027/thc10",
+      "published_at": "2026-12-19T12:47:06.356264+00:00",
+      "result": {
+        "post_id": "18112677875260451",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhIXIshm-SG",
+        "reply_id": "18088168718726707",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhIXJu_Gw0h"
+      }
     },
     {
       "id": "th_thc11",

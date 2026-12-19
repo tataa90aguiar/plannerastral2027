@@ -1,9 +1,10 @@
 name: TearTe Publicador 24x7
 
 on:
-  schedule:
-    # A cada hora às :05 entre 09h05 e 21h05 (America/Sao_Paulo = UTC-3 -> 12..23,0 UTC)
-    - cron: "5 12-23,0 * * *"
+  # Pausado temporariamente para nova linha editorial (reativar quando nova fila estiver pronta)
+  # schedule:
+  #   # A cada hora às :05 entre 09h05 e 21h05 (America/Sao_Paulo = UTC-3 -> 12..23,0 UTC)
+  #   - cron: "5 12-23,0 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

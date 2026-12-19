@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-19T12:47:06.356318+00:00",
+  "updated_at": "2026-12-19T13:41:28.299991+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -190,13 +190,17 @@
       "id": "ig_st3",
       "channel": "instagram_story",
       "scheduled_at": "2026-12-19T10:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "st3_story_virada_19dez",
       "aesthetic": "almanaque_claro_svg",
       "transit_source": "dez2026_hoje",
       "angle": "story_virada_19dez",
       "utm_content": "st3_story_virada_19dez",
-      "image_url": "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/stories/story_c3.jpg"
+      "image_url": "https://tataa90aguiar.github.io/plannerastral2027/media/ab-c1/stories/story_c3.jpg",
+      "published_at": "2026-12-19T13:41:07.178197+00:00",
+      "result": {
+        "media_id": "18143463877727480"
+      }
     },
     {
       "id": "ig_st4",
@@ -414,14 +418,21 @@
       "id": "th_thc11",
       "channel": "threads",
       "scheduled_at": "2026-12-19T10:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc11_lua_cheia_leao_22_jan",
       "aesthetic": "texto_autoral",
       "transit_source": "jan2027_previa",
       "angle": "lua_cheia_leao_22_jan",
       "utm_content": "thc11_lua_cheia_leao_22_jan",
       "texto": "Em 22/01/2027 temos Lua Cheia em Leão às 09h17 (e virada de Câncer para Leão às 05h45).\n\nUm marco para iluminar a expressão autoral: reconhecer avanços reais e criar com presença, sem depender de aplauso externo.\n\nChaves simbólicas práticas para quem vive da própria voz e criação.",
-      "comentario": "Garanta os 365 dias de 2027 no seu Google Calendar + Newsletter criativa mensal (R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc11"
+      "comentario": "Garanta os 365 dias de 2027 no seu Google Calendar + Newsletter criativa mensal (R$ 44): https://tataa90aguiar.github.io/plannerastral2027/thc11",
+      "published_at": "2026-12-19T13:41:28.299948+00:00",
+      "result": {
+        "post_id": "18082647503453449",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhIdWstoOdq",
+        "reply_id": "18070817318794699",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhIdYGsoPkR"
+      }
     },
     {
       "id": "th_thc12",

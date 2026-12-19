@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guia Gratuito: Saturno sem Dureza — TEARTE</title>
+<meta name="description" content="Baixe gratuitamente o guia Saturno sem Dureza: os 12 signos de Saturno, ritual de 10 minutos para o Sol em Capricórnio e planejamento conectado para 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ivory: #FBF8F3;
+    --sand: #F3EDE3;
+    --stone: #E8DFD0;
+    --night: #191614;
+    --ink: #1C1917;
+    --ink-soft: #3F3A36;
+    --muted: #665F58;
+    --line: #DDD3C3;
+    --terra: #B45339;
+    --terra-dark: #8F341D;
+    --gold-light: #E8C684;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background: var(--ivory);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .topbar {
+    background: var(--night);
+    color: var(--gold-light);
+    padding: 14px 20px;
+    border-bottom: 1px solid rgba(232,198,132,0.22);
+  }
+  .topbar-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .brand {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--ivory);
+    letter-spacing: 0.04em;
+    text-transform: none;
+  }
+  .hero {
+    background: var(--night);
+    color: var(--ivory);
+    padding: 52px 20px 64px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(180,83,57,0.24) 0%, rgba(25,22,20,0) 70%);
+    right: -80px;
+    top: -60px;
+    pointer-events: none;
+  }
+  .wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 44px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+  }
+  .kicker {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(42px, 6vw, 62px);
+    line-height: 1.02;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 18px;
+  }
+  .lead {
+    font-size: 16px;
+    color: var(--stone);
+    max-width: 500px;
+    margin-bottom: 24px;
+  }
+  .bullets {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--ivory);
+  }
+  .bullets li::before {
+    content: "✦ ";
+    color: var(--gold-light);
+  }
+  .card {
+    background: var(--ivory);
+    color: var(--ink);
+    padding: 32px 28px;
+    border: 1px solid rgba(232,198,132,0.32);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.28);
+  }
+  .card h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 30px;
+    line-height: 1.1;
+    margin-bottom: 8px;
+  }
+  .card p.sub {
+    font-size: 13.5px;
+    color: var(--muted);
+    margin-bottom: 20px;
+  }
+  .field { margin-bottom: 14px; }
+  label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-bottom: 6px;
+  }
+  input, select {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid var(--line);
+    background: #FFFFFF;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 14.5px;
+    outline: none;
+    transition: border-color 0.15s ease;
+  }
+  input:focus, select:focus { border-color: var(--terra); }
+  .btn {
+    width: 100%;
+    background: var(--terra);
+    color: #FFFFFF;
+    border: none;
+    padding: 14px 18px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 6px;
+    transition: background 0.15s ease;
+  }
+  .btn:hover { background: var(--terra-dark); }
+  .privacy {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 12px;
+    line-height: 1.45;
+  }
+  .status-msg {
+    display: none;
+    margin-top: 12px;
+    padding: 10px 12px;
+    background: var(--sand);
+    border-left: 3px solid var(--terra);
+    font-size: 12.5px;
+    color: var(--ink-soft);
+  }
+  .section {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 46px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .feat {
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+  }
+  .feat .num {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--terra);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .feat h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 22px;
+    margin-bottom: 6px;
+  }
+  .feat p {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+    background: var(--sand);
+  }
+  @media (max-width: 820px) {
+    .wrap, .section { grid-template-columns: 1fr; }
+    .hero { padding: 36px 18px 48px; }
+    .wrap { gap: 28px; }
+  }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="brand">TEARTE ✦</span>
+      <span>Guia Gratuito • Sol em Capricórnio</span>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="wrap">
+      <div>
+        <span class="kicker">Dossiê de Saturno (♄) • Edição 2027</span>
+        <h1>Saturno sem Dureza</h1>
+        <p class="lead">
+          Descubra qual teste Saturno está te pedindo e como transformar a cobrança do planejamento em
+          <strong>estrutura viva</strong> — fluindo com a sua natureza criadora em 2027.
+        </p>
+        <ul class="bullets">
+          <li>Guia em PDF (5 páginas editoriais) com leitura imediata</li>
+          <li>Os 12 signos de Saturno: investigação + micro-prática</li>
+          <li>Ritual de 10 minutos para o Sol em Capricórnio (21/12, 17h50)</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Receba o guia grátis</h2>
+        <p class="sub">Preencha abaixo e o PDF abre na hora (e enviamos uma cópia pro seu e-mail).</p>
+
+        <!--
+          FORMULÁRIO CONECTADO AO BREVO:
+          Formulário: "TEARTE - Guia Saturno 2027"
+          Lista: "TEARTE - Leads Guia Saturno 2027" (ID 11, Pasta 9 - TEARTE)
+          Redirecionamento pós-envio: https://tataa90aguiar.github.io/plannerastral2027/saturno/obrigado.html
+        -->
+        <form id="sib-form" method="POST" action="https://33a387c1.sibforms.com/serve/MUIFALsXW2z44hwvZzB5L4EdbcHfxQst1wVIVM4TbKbVXUIJONFmJRDuFiIIMzJYzN3Uze0a95iXtRcypX8d7b5X_tgrJiCbIUNK4wGJf1xFWUMTOuPQM9LxcFgPh3psExR_sTN5tcCOq5Zb3E183twfO1bgNgL-lhZTnNf5Ml44PFAdShjCbUAcfYmPKlqDGE43WK29bUCP0iI7" data-type="subscription">
+          <div class="field">
+            <label for="NOME">Seu nome</label>
+            <input id="NOME" name="NOME" type="text" maxlength="200" placeholder="Como podemos te chamar?" required autocomplete="given-name">
+          </div>
+          <div class="field">
+            <label for="EMAIL">Seu melhor e-mail</label>
+            <input id="EMAIL" name="EMAIL" type="email" placeholder="voce@email.com" data-required="true" required autocomplete="email">
+          </div>
+
+          <input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off">
+          <input type="hidden" name="locale" value="pt">
+          <input type="hidden" name="html_type" value="simple">
+
+          <button type="submit" class="btn">Quero baixar o guia grátis →</button>
+          <p class="privacy">
+            Sem spam. Ao baixar, você entra na lista exclusiva da TEARTE para receber conteúdos de planejamento criativo pelos astros (e pode sair quando quiser).
+          </p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <section class="section">
+    <div class="feat">
+      <div class="num">01</div>
+      <h3>Margens do rio</h3>
+      <p>Entenda por que Saturno não é falta de sorte — e como ele sustenta o que você quer construir.</p>
+    </div>
+    <div class="feat">
+      <div class="num">02</div>
+      <h3>12 signos diretos</h3>
+      <p>Cada posicionamento com o teste central, uma pergunta de investigação e uma micro-prática.</p>
+    </div>
+    <div class="feat">
+      <div class="num">03</div>
+      <h3>Planejamento conectado</h3>
+      <p>Um caminho prático para viver 2027 com estrutura sem abrir mão do seu ritmo criativo.</p>
+    </div>
+  </section>
+
+  <footer>
+    TEARTE • Astrologia como chave de investigação, nunca sentença. Por Thaís Aguiar.
+  </footer>
+
+</body>
+</html>

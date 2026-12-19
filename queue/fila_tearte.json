@@ -1,7 +1,7 @@
 {
   "campaign": "tearte_ab_24x7_c1",
   "price_public_brl": 44,
-  "updated_at": "2026-12-19T20:36:20.557999+00:00",
+  "updated_at": "2026-12-19T21:32:12.702156+00:00",
   "items": [
     {
       "id": "ig_ab1",
@@ -522,14 +522,21 @@
       "id": "th_thc16",
       "channel": "threads",
       "scheduled_at": "2026-12-19T18:00:00-03:00",
-      "status": "pending",
+      "status": "published",
       "experiment_id": "thc16_vespera_entrega_365_dias",
       "aesthetic": "texto_autoral",
       "transit_source": "jan2027_previa",
       "angle": "vespera_entrega_365_dias",
       "utm_content": "thc16_vespera_entrega_365_dias",
       "texto": "Amanhã (20/12) entram na área de membros os 365 dias completos de O Céu de 2027.\n\n✓ 365 dias da Lua + viradas em Brasília\n✓ Fases, 5 eclipses, retrogradações e ingressos\n✓ Leituras autorais Thaís Aguiar\n✓ Bônus: Newsletter mensal de planejamento criativo\n\nPagamento único: R$ 44.",
-      "comentario": "Últimas horas para testar Janeiro antes da liberação anual amanhã (7 dias de garantia): https://tataa90aguiar.github.io/plannerastral2027/thc16"
+      "comentario": "Últimas horas para testar Janeiro antes da liberação anual amanhã (7 dias de garantia): https://tataa90aguiar.github.io/plannerastral2027/thc16",
+      "published_at": "2026-12-19T21:32:12.702108+00:00",
+      "result": {
+        "post_id": "18109224908371047",
+        "permalink": "https://www.threads.com/@tearteastrologia/post/DhJTOaZD3Ub",
+        "reply_id": "18139315240776349",
+        "reply_permalink": "https://www.threads.com/@tearteastrologia/post/DhJTPnzDwI8"
+      }
     }
   ]
 }

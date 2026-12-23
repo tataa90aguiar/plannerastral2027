@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You're on the Waitlist — The 2027 Sky | TEARTE</title>
+  <meta name="description" content="Your spot on The 2027 Sky English Edition waitlist is confirmed." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">✦</span> TEARTE
+      </a>
+      <span class="topbar-tag">Waitlist Confirmed</span>
+    </div>
+  </header>
+
+  <main class="section" style="border-bottom: none; min-height: 68vh; display: flex; align-items: center;">
+    <div class="container-narrow">
+      <div class="card" style="padding: 36px 28px; text-align: center;">
+        <span class="eyebrow">You’re on the list</span>
+        <h1 style="font-size: clamp(32px, 5vw, 46px); margin-bottom: 14px;">Welcome to The 2027 Sky waitlist.</h1>
+        <p style="font-size: 16px; color: var(--ink-soft); max-width: 500px; margin: 0 auto 24px;">
+          Thank you for joining! You’ll be the first to receive an email from <strong>contato@tearteastrologia.com.br</strong> the moment the English Edition (US$ 12 one-time • 4 timezones • 486 events) opens for checkout.
+        </p>
+
+        <div class="cta-group" style="gap: 12px;">
+          <a href="https://tearteastrologia.com.br/en/services/" class="btn-primary">
+            Explore 1:1 Readings in English
+          </a>
+          <a href="index.html" class="btn-secondary">
+            Back to The 2027 Sky Preview
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026–2027 TEARTE • Authorship: Thaís Aguiar — The 2027 Sky
+      <div class="footer-legal">
+        <a href="https://tearteastrologia.com.br/en/">TEARTE Home (EN)</a>
+        <a href="https://tearteastrologia.com.br/privacidade/">Privacy Policy</a>
+        <a href="https://tearteastrologia.com.br/termos/">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script>
+    (function () {
+      var cfg = window.TEARTE_CONFIG || {};
+      if (cfg.META_PIXEL_ID) {
+        !(function (f, b, e, v, n, t, s) {
+          if (f.fbq) return;
+          n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+          if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = [];
+          t = b.createElement(e); t.async = !0; t.src = v;
+          s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+        })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+        window.fbq("init", cfg.META_PIXEL_ID);
+        window.fbq("track", "PageView");
+        window.fbq("track", "Lead", { content_name: "The 2027 Sky EN Waitlist Confirmed" });
+      }
+    })();
+  </script>
+</body>
+</html>

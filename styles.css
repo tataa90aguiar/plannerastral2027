@@ -770,3 +770,129 @@ footer {
   color: var(--muted);
   line-height: 1.6;
 }
+
+/* Real Buyer Proof Screenshots (Planner PT) */
+.proof-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+@media (min-width: 720px) {
+  .proof-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+}
+
+.proof-card {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.proof-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #11181E;
+}
+
+.proof-caption {
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+
+.proof-caption strong {
+  color: var(--ink);
+  display: block;
+  margin-bottom: 2px;
+}
+
+/* EN Waitlist Form */
+.waitlist-form {
+  max-width: 440px;
+  margin: 18px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.waitlist-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.waitlist-field label {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.waitlist-field input {
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.waitlist-field input:focus {
+  outline: none;
+  border-color: var(--accent-dark);
+  background: var(--paper);
+}
+
+.waitlist-form .btn-primary {
+  max-width: none;
+  margin-top: 4px;
+}
+
+.waitlist-privacy {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.5;
+}
+
+.waitlist-privacy a {
+  color: var(--accent-dark);
+  text-decoration: underline;
+}
+
+/* Footer Legal Links */
+.footer-legal {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+}
+
+.footer-legal a {
+  color: var(--ink-soft);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-legal a:hover {
+  color: var(--accent-dark);
+}

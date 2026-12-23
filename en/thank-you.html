@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Confirmed — The 2027 Sky | TEARTE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">✦</span> TEARTE
+      </a>
+      <span class="topbar-tag">Order Confirmed</span>
+    </div>
+  </header>
+
+  <main class="section" style="border-bottom:none;">
+    <div class="container-narrow">
+      <div class="card" style="padding: 36px 28px; margin-bottom: 24px;">
+        <span class="eyebrow">Welcome to The 2027 Sky</span>
+        <h1 style="font-size: clamp(32px, 5vw, 46px); margin-bottom: 14px;">Your order is confirmed.</h1>
+        <p style="font-size: 15.5px; color: var(--ink-soft); margin-bottom: 22px;">
+          Hotmart has just sent your instant access link to the email address used at checkout. Follow these 3 quick steps to set up your 2027 calendar:
+        </p>
+
+        <ul class="check-list">
+          <li><strong>1. Open your Hotmart email:</strong> click the link to enter your member area right away (check Spam/Promotions if you don’t see it within a few minutes).</li>
+          <li><strong>2. Download your bundle:</strong> grab <code>The_2027_Sky_2027_Full_Edition_TEARTE.zip</code> and open <code>Import_Guide_The_2027_Sky_TEARTE.pdf</code> inside.</li>
+          <li><strong>3. Pick your timezone &amp; import:</strong> choose the single <code>.ics</code> file that matches your region (<strong>US Eastern</strong>, <strong>US Pacific</strong>, <strong>UK / London</strong>, or <strong>UTC</strong>) and import it into a dedicated calendar in Google Calendar, Apple Calendar, or Outlook.</li>
+        </ul>
+
+        <p style="font-size: 13.5px; color: var(--muted); margin-top: 20px;">
+          Tip: Keep the downloaded ZIP as a backup so you can re-import your planner anytime on another device. Remember that all timed events are stored in exact UTC timestamps and convert automatically to your local timezone.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      Authorship: Thaís Aguiar • TEARTE — The 2027 Sky (Digital Astrological Planner)<br />
+      Secure checkout processed by Hotmart • 7-day unconditional guarantee
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script>
+    (function () {
+      var cfg = window.TEARTE_CONFIG || {};
+      var valueUsd = typeof cfg.PRICE_USD === "number" ? cfg.PRICE_USD : 12.0;
+      if (cfg.META_PIXEL_ID) {
+        !(function (f, b, e, v, n, t, s) {
+          if (f.fbq) return;
+          n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+          if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = [];
+          t = b.createElement(e); t.async = !0; t.src = v;
+          s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+        })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+        window.fbq("init", cfg.META_PIXEL_ID);
+        window.fbq("track", "PageView");
+        window.fbq("track", "Purchase", { value: valueUsd, currency: "USD" });
+      }
+    })();
+  </script>
+</body>
+</html>
